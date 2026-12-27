@@ -1,0 +1,5 @@
+model,cv_rmse,test_rmse,test_rmse_capped_labels,nasa_score
+Ridge,18.46,18.89,17.68,568.47
+Random forest,15.29,16.92,15.6,412.28
+Gradient boosting,15.09,15.49,14.15,339.85
+Always the training mean,41.67,43.07,41.94,33629.23
